@@ -1,0 +1,36 @@
+# ---------- 密钥与凭据：一律不入库 ----------
+id_rsa
+id_ed25519
+id_*.pub
+*.pem
+*.key
+*.ppk
+secrets/
+passwords.txt
+
+# ---------- 镜像与虚拟化产物 ----------
+*.iso
+*.vdi
+*.vmdk
+*.ova
+*.vbox
+VirtualBox VMs/
+
+# ---------- 运行时产物 / 日志 ----------
+logs/
+*.log.gz
+*.pid
+data/
+target/
+
+# ---------- 系统与编辑器 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# ---------- 说明 ----------
+# evidence/*.log 是刻意保留的验证输出（不含口令），不要忽略：
+!evidence/*.log
