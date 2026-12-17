@@ -1,0 +1,7 @@
+# Hadoop 3.x 的 workers 文件（旧版本 slaves）
+# 说明：本实验三台虚拟机同时承担 DataNode 角色，
+#       目的是在不增加节点的前提下满足 dfs.replication=3 的三副本要求。
+#       生产环境通常把 NameNode/ResourceManager 与 DataNode 分离部署。
+master
+slave1
+slave2
