@@ -1,0 +1,5 @@
+Live datanodes (3):
+0. BP-1356849625-192.168.10.10-1797508104431:blk_1073741825_1001 len=211 Live_repl=3  [DatanodeInfoWithStorage[192.168.10.12:9866,DS-3d8099b6-213b-4036-94ad-d8073c2b4a52,DISK], DatanodeInfoWithStorage[192.168.10.10:9866,DS-5ba6ec77-55ed-4ee8-b900-afa092bc6e3b,DISK], DatanodeInfoWithStorage[192.168.10.11:9866,DS-5fb3fa38-a064-4490-85a7-2c199f9f05d6,DISK]]
+Status: HEALTHY
+ Under-replicated blocks:	0 (0.0 %)
+ Average block replication:	3.0

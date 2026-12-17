@@ -1,0 +1,18 @@
+---- master ZKFC 日志 ----
+	at org.apache.hadoop.ha.ZKFailoverController.fenceOldActive(ZKFailoverController.java:532)
+	at org.apache.hadoop.ha.ZKFailoverController.access$1100(ZKFailoverController.java:63)
+	at org.apache.hadoop.ha.ZKFailoverController$ElectorCallbacks.fenceOldActive(ZKFailoverController.java:968)
+2026-12-17 20:03:23,623 WARN org.apache.hadoop.ha.NodeFencer: Fencing method org.apache.hadoop.ha.SshFenceByTcpPort(null) was unsuccessful.
+2026-12-17 20:03:23,636 INFO org.apache.hadoop.ha.ShellCommandFencer: Launched fencing command '/bin/true' with pid 21461
+2026-12-17 20:03:23,670 INFO org.apache.hadoop.ha.NodeFencer: ====== Fencing successful by method org.apache.hadoop.ha.ShellCommandFencer(/bin/true) ======
+2026-12-17 20:03:23,681 INFO org.apache.hadoop.ha.ZKFailoverController: Trying to make NameNode at master/192.168.10.10:8020 active...
+2026-12-17 20:03:24,612 INFO org.apache.hadoop.ha.ZKFailoverController: Successfully transitioned NameNode at master/192.168.10.10:8020 to active state
+---- slave1 ZKFC 日志 ----
+2026-12-17 20:02:31,541 INFO org.apache.hadoop.hdfs.tools.DFSZKFailoverController: Failover controller configured for NameNode NameNode at slave1/192.168.10.11:8020
+2026-12-17 20:02:31,907 INFO org.apache.hadoop.ha.ZKFailoverController: ZKFC RpcServer binding to /192.168.10.11:8019
+2026-12-17 20:02:32,260 INFO org.apache.hadoop.ha.ZKFailoverController: Local service NameNode at slave1/192.168.10.11:8020 entered state: SERVICE_HEALTHY
+2026-12-17 20:02:32,326 INFO org.apache.hadoop.ha.ZKFailoverController: Trying to make NameNode at slave1/192.168.10.11:8020 active...
+2026-12-17 20:02:32,885 INFO org.apache.hadoop.ha.ZKFailoverController: Successfully transitioned NameNode at slave1/192.168.10.11:8020 to active state
+2026-12-17 20:03:22,487 INFO org.apache.hadoop.ha.ZKFailoverController: Local service NameNode at slave1/192.168.10.11:8020 entered state: SERVICE_NOT_RESPONDING
+2026-12-17 20:03:22,548 WARN org.apache.hadoop.hdfs.tools.DFSZKFailoverController: Can't get local NN thread dump due to Connection refused (Connection refused)
+2026-12-17 20:03:22,548 INFO org.apache.hadoop.ha.ZKFailoverController: Quitting master election for NameNode at slave1/192.168.10.11:8020 and marking that fencing is necessary

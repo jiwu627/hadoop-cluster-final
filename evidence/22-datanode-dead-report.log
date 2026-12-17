@@ -1,0 +1,12 @@
+Live datanodes (2):
+Name: 192.168.10.10:9866 (master)
+Hostname: master
+Name: 192.168.10.12:9866 (slave2)
+Hostname: slave2
+Dead datanodes (1):
+Name: 192.168.10.11:9866 (slave1)
+Hostname: slave1
+0. BP-1356849625-192.168.10.10-1797508104431:blk_1073741825_1001 len=211 Live_repl=2  [DatanodeInfoWithStorage[192.168.10.12:9866,DS-3d8099b6-213b-4036-94ad-d8073c2b4a52,DISK], DatanodeInfoWithStorage[192.168.10.10:9866,DS-5ba6ec77-55ed-4ee8-b900-afa092bc6e3b,DISK]]
+Status: HEALTHY
+ Under-replicated blocks:	1 (100.0 %)
+ Missing replicas:		1 (33.333332 %)

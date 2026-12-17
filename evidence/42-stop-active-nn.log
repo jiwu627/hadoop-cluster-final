@@ -1,0 +1,6 @@
+WARNING: HADOOP_NAMENODE_OPTS has been replaced by HDFS_NAMENODE_OPTS. Using value of HADOOP_NAMENODE_OPTS.
+12209 NodeManager
+12756 JournalNode
+9721 QuorumPeerMain
+13417 DFSZKFailoverController
+13149 DataNode

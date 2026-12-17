@@ -1,0 +1,5 @@
+Found 1 items
+-rw-r--r--   3 hadoop supergroup         60 2026-12-17 20:03 hdfs://mycluster/ha/ha-test.txt
+ha cluster test
+line2 hdfs mycluster
+line3 journalnode zkfc

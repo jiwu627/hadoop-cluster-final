@@ -1,0 +1,14 @@
+cluster	1
+datanode	1
+hadoop	3
+hdfs	4
+journalnode	2
+mapreduce	3
+namenode	1
+nodemanager	1
+nodes	1
+resourcemanager	1
+three	1
+yarn	3
+zkfc	1
+zookeeper	3

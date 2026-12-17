@@ -1,0 +1,2 @@
+master:8020                                        standby   
+slave1:8020                                        active    

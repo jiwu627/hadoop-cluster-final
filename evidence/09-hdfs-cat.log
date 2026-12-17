@@ -1,0 +1,5 @@
+hadoop hdfs mapreduce yarn hdfs
+hadoop cluster three nodes journalnode zookeeper
+hdfs namenode datanode journalnode zookeeper zkfc
+mapreduce yarn resourcemanager nodemanager
+hadoop hdfs yarn zookeeper mapreduce

@@ -1,0 +1,6 @@
+Starting namenodes on [master]
+master: WARNING: HADOOP_NAMENODE_OPTS has been replaced by HDFS_NAMENODE_OPTS. Using value of HADOOP_NAMENODE_OPTS.
+Starting datanodes
+slave2: WARNING: log4j.properties is not found. HADOOP_CONF_DIR may be incomplete.
+slave1: WARNING: log4j.properties is not found. HADOOP_CONF_DIR may be incomplete.
+Starting secondary namenodes [master]

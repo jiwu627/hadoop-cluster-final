@@ -1,0 +1,8 @@
+total 3.1M
+-rw-rw-r-- 1 hadoop hadoop  217 Dec 17 19:48 VERSION
+-rw-rw-r-- 1 hadoop hadoop 1.0M Dec 17 19:48 edits_0000000000000000001-0000000000000000001
+-rw-rw-r-- 1 hadoop hadoop 1.0M Dec 17 19:53 edits_0000000000000000002-0000000000000000121
+-rw-rw-r-- 1 hadoop hadoop 1.0M Dec 17 19:54 edits_inprogress_0000000000000000122
+-rw-rw-r-- 1 hadoop hadoop  401 Dec 17 19:48 fsimage_0000000000000000000
+-rw-rw-r-- 1 hadoop hadoop   62 Dec 17 19:48 fsimage_0000000000000000000.md5
+-rw-rw-r-- 1 hadoop hadoop    4 Dec 17 19:54 seen_txid

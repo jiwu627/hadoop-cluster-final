@@ -1,0 +1,4 @@
+[apply-conf] 安装 base 配置到 /opt/hadoop/etc/hadoop
+[apply-conf] 已同步配置到 slave1
+[apply-conf] 已同步配置到 slave2
+[apply-conf] 当前生效配置：<value>hdfs://master:8020</value>

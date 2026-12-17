@@ -1,0 +1,4 @@
+Starting resourcemanager
+Starting nodemanagers
+slave2: WARNING: log4j.properties is not found. HADOOP_CONF_DIR may be incomplete.
+slave1: WARNING: log4j.properties is not found. HADOOP_CONF_DIR may be incomplete.

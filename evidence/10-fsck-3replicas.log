@@ -1,0 +1,44 @@
+FSCK started by hadoop (auth:SIMPLE) from /192.168.10.10 for path /test/test.txt at Thu Dec 17 19:50:47 CST 2026
+
+/test/test.txt 211 bytes, replicated: replication=3, 1 block(s):  OK
+0. BP-1356849625-192.168.10.10-1797508104431:blk_1073741825_1001 len=211 Live_repl=3  [DatanodeInfoWithStorage[192.168.10.12:9866,DS-3d8099b6-213b-4036-94ad-d8073c2b4a52,DISK], DatanodeInfoWithStorage[192.168.10.11:9866,DS-5fb3fa38-a064-4490-85a7-2c199f9f05d6,DISK], DatanodeInfoWithStorage[192.168.10.10:9866,DS-5ba6ec77-55ed-4ee8-b900-afa092bc6e3b,DISK]]
+
+
+Status: HEALTHY
+ Number of data-nodes:	3
+ Number of racks:		1
+ Total dirs:			0
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	211 B
+ Total files:	1
+ Total blocks (validated):	1 (avg. block size 211 B)
+ Minimally replicated blocks:	1 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	3
+ Average block replication:	3.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Thu Dec 17 19:50:47 CST 2026 in 14 milliseconds
+
+
+The filesystem under path '/test/test.txt' is HEALTHY

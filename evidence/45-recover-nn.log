@@ -1,0 +1,8 @@
+WARNING: HADOOP_NAMENODE_OPTS has been replaced by HDFS_NAMENODE_OPTS. Using value of HADOOP_NAMENODE_OPTS.
+zkfc is running as process 13417.  Stop it first and ensure /opt/hadoop/pids/hadoop-hadoop-zkfc.pid file is empty before retry.
+master:8020                                        active    
+slave1:8020                                        standby   
+NODE       DAEMONS
+master     DFSZKFailoverController,DataNode,JournalNode,NameNode,NodeManager,QuorumPeerMain,ResourceManager
+slave1     DFSZKFailoverController,DataNode,JournalNode,NameNode,NodeManager,QuorumPeerMain
+slave2     DataNode,JournalNode,NodeManager,QuorumPeerMain

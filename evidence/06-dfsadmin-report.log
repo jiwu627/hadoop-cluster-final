@@ -1,0 +1,25 @@
+Configured Capacity: 61853466624 (57.61 GB)
+DFS Used: 73728 (72 KB)
+DFS Used%: 0.00%
+	Under replicated blocks: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+Live datanodes (3):
+Name: 192.168.10.10:9866 (master)
+Hostname: master
+Configured Capacity: 20617822208 (19.20 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 6901260288 (6.43 GB)
+DFS Used%: 0.00%
+Name: 192.168.10.11:9866 (slave1)
+Hostname: slave1
+Configured Capacity: 20617822208 (19.20 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 6153650176 (5.73 GB)
+DFS Used%: 0.00%
+Name: 192.168.10.12:9866 (slave2)
+Hostname: slave2
+Configured Capacity: 20617822208 (19.20 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 6153605120 (5.73 GB)
+DFS Used%: 0.00%
